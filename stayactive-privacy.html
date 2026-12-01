@@ -1,38 +1,37 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>StayActive privacy policy | Aqsaq Studio</title><style>body{font:17px/1.7 system-ui,sans-serif;max-width:820px;margin:48px auto;padding:0 24px;color:#152847;background:#f5f7fc}h1{color:#2563eb}p{white-space:pre-wrap}a{color:#2563eb}</style><main><h1>StayActive privacy policy</h1><p>StayActive privacy policy
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>StayActive privacy policy | Aqsaq Studio</title><style>body{font:17px/1.7 system-ui,sans-serif;max-width:820px;margin:48px auto;padding:0 24px;color:#152847;background:#f5f7fc}h1{color:#2563eb}p{white-space:pre-wrap}a{color:#2563eb}</style><main><h1>StayActive privacy policy</h1><p>StayActive privacy policy — Google Play version 1.0
 Effective: 1 December 2026
 
 Publisher: AQSAQ SOFT s.r.o., trading as Aqsaq Studio, Czechia.
 Privacy and support: aqsaq.soft@gmail.com
 
-Local records
-StayActive stores your session preferences, reply templates, selected app identifiers, hashed duplicate/cooldown identifiers, a bounded action-summary log, optional account identifiers and meeting schedules in app-private storage. API credentials and meeting URLs use Android Keystore encryption. Ordinary preferences are not an encrypted vault. Drafts and incoming message content are processed in memory rather than deliberately archived by the app. Android backups are disabled. OS diagnostics and a compromised device are outside these app-level guarantees.
+On-device operation
+This Google Play version has no Internet permission, AI provider, cloud backend, account sign-in, API token connection, advertising, analytics, tracking or remote crash-reporting SDK. It does not send records to an Aqsaq Studio server. Android, Google Play, your messengers, your email service and this website's host have their own data practices. Private development previews with additional connected features are not covered by this Play-specific notice.
 
-Notification access and replies
-Android grants broad notification access if you enable it. StayActive processes notifications only from apps you select during an active session. It reads eligible message text, conversation/sender context and available Reply actions. App labels and launcher-visible app identifiers are used locally to build your selection list; StayActive does not upload that inventory.
+Local data
+StayActive stores session preferences, reply templates, selected app identifiers, hashed duplicate/cooldown identifiers, a bounded action-summary log and meeting schedules in app-private storage. Meeting links are protected with Android Keystore encryption. Ordinary preferences are not an encrypted vault. Incoming message content and review drafts are held in memory rather than deliberately archived by the app. Android backups are disabled. OS diagnostics and compromised devices are outside this app-level behavior.
 
-In custom reply mode your saved text can be sent automatically through the messenger's notification Reply action, with conversation cooldowns and a session limit. Smart suggestions and AI drafts wait for your review before sending. Your messenger receives sent text and keeps it under its own rules. A successful Reply action is not a delivery or read receipt. Only use message processing where you have permission to process the participants' information and where account, workplace and messenger rules permit it.
+Notification access
+If you enable notification access, Android grants broad access at the OS permission level. During an active session StayActive processes notifications only from apps you select. It reads eligible message text, conversation/sender context and available Reply actions to prepare your chosen response. Launcher-visible app labels/identifiers build the local selection list; StayActive does not upload that inventory.
 
-Optional AI
-After you enable AI mode, the latest eligible message text, up to 4,000 characters, and a drafting instruction are sent directly to the compatible HTTPS provider you configure. StayActive does not intentionally include the sender name or conversation history in that request. A message may itself contain names or other sensitive information. The provider also receives ordinary connection information and the API credential you configure for it. No default provider or free AI service is supplied.
+Replies and other apps
+Custom reply mode passes your saved text to the selected messenger's notification Reply action automatically during the timed session, after you confirm that mode. Conversation cooldowns and a 20-reply session limit apply. Smart suggestions are local text rules; they remain drafts until you review and choose Send. These are not AI-generated replies. A supported Reply action is required.
 
-Aqsaq Studio does not control the retention, training, subprocessors, location or international transfers of an arbitrary user-selected provider. Choose a provider and agreement permitted for the messages you process. Do not use a provider that trains on restricted messenger data or otherwise breaches applicable rules. App consent does not establish a legal basis for every participant's data. Stop prevents new app requests; it cannot retract text already sent to a provider.
-
-Optional account connections
-If you configure a Microsoft or Slack connection, your access token is sent directly to that service over HTTPS to check account presence. An optional Microsoft Available request also sends your configured Microsoft user/application identifiers. These are service requests, not a guarantee of how your account appears to others. No messenger password is requested by StayActive. The external service processes requests under its own terms and privacy practices.
+The selected messenger receives the outgoing text and handles delivery, networking and retention under its own practices. StayActive's lack of Internet permission does not prevent that messenger from sending your reply. A successful Reply action is not a delivery/read receipt. Only automate messages you are authorized to process, respecting participants' rights, workplace rules and messenger policies.
 
 Meetings and background work
-Meeting names and schedules stay on the device; protected meeting links are passed to the meeting app when opened. Meeting apps process those links and any ensuing meeting under their own practices. An active timed session has an ongoing notification with a Stop action. Device and battery rules may delay work. Sessions do not automatically resume after reboot or process shutdown. Online status, delivery, attendance and mute state are not guaranteed.
+Meeting reminders use names, times and links you enter. Links are passed to the meeting app only when you choose Open meeting. This Play version does not automatically open/join meetings, inspect meeting screens, or request Accessibility or exact-alarm access. Reminders require an active session and may be delayed or skipped by Android/session timing restrictions. Joining, microphone, camera and admission remain under your control in the meeting app.
 
-Deletion and retention
-Stop clears live drafts. Clear saved connections removes currently saved API keys/tokens. Remove a meeting to cancel its reminder and clear its protected link. Clearing Android app storage or uninstalling removes the app's local records and settings. Sent messages, provider records, exported/shared copies, separately retained backups and operating-system records remain outside StayActive's control. There is no StayActive online account or developer-operated message store. Use the relevant provider's controls for its records.
+An active session has an ongoing notification with a Stop action. Optional keep-awake holds a bounded screen wake lock while supported by the device; it does not simulate taps or certify an online account. Sessions do not automatically resume after reboot or process shutdown. Online status, message delivery, attendance and uninterrupted background operation are not guaranteed.
 
-No advertisements or tracking SDK
-This release includes no ad, analytics, attribution, remote crash-reporting or billing SDK, and no app-operated cloud backend. This does not mean that Google Play, Android, GitHub, messengers, your email service or your selected AI provider collect no information.
+Retention and deletion
+Stop clears live drafts. Remove a meeting to cancel its reminder and clear its protected link. Clearing Android app storage or uninstalling removes local records and settings. Sent messages, external app/provider records, OS records, exports and separately retained copies are outside StayActive's control and must be managed with their respective services. There is no StayActive online account or developer-operated message store to delete.
 
 Support, website and rights
-If you email support, the publisher and email provider receive your sender address and the information you choose to send. We use it to answer your request and retain it only as needed for support and applicable obligations. Do not email private messages, credentials or other confidential records. The public policy website is hosted on GitHub Pages; its host may process connection/request information to serve the page. No website tracking scripts are added by the publisher.
+If you email aqsaq.soft@gmail.com, the publisher and email provider receive your sender address and the information you choose to send. We use it to answer your request and retain it only as needed for support and applicable obligations. Do not send private messages, credentials or confidential records.
 
-For data received by the publisher, contact aqsaq.soft@gmail.com to ask about access, correction, deletion, restrictions or applicable privacy rights. Where applicable, you may complain to a competent data-protection authority. The publisher cannot remotely retrieve or erase records that remain only on your device or with an independent provider. An organization's controller/processor roles, legal basis, provider contracts and transfer safeguards must be established for that deployment.
+This policy website is hosted on GitHub Pages. Its host may process connection/request information, such as IP addresses, to serve the page. The publisher adds no analytics or tracking scripts. Website access is separate from the app's on-device operation.
 
-This policy describes data handling; it does not waive mandatory rights or promise legal compliance for every use. The effective date identifies this version. We will update it when app practices change.
-</p><h2>Google Play release</h2><p>Meeting reminders and manual links only. This version does not use an Accessibility service or exact-alarm permission, and it does not automatically open or join meetings.</p><p><a href="mailto:aqsaq.soft@gmail.com">Contact support</a></p></main></html>
+For data received by the publisher, contact the support address to ask about access, correction, deletion, restrictions or applicable privacy rights. Where applicable, you may complain to a competent data-protection authority. The publisher cannot remotely retrieve or erase records that remain only on your device or with an independent messenger/provider. An organization's legal basis and controller/processor roles must be established for that deployment.
+
+This notice does not waive mandatory rights or promise legal compliance for every use. We will update the notice when app practices change; the effective date identifies this version.
+</p><p><a href="mailto:aqsaq.soft@gmail.com">Contact support</a></p></main></html>
